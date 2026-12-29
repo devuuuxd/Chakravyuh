@@ -1,0 +1,6 @@
+{
+  "name": "Chakravyuh",
+  "description": "Local-first security inspector for GitHub repositories built on one rule: information is not authority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

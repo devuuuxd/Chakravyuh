@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    path { stroke: #ffffff; }
+    circle { fill: #ffffff; }
+    @media (prefers-color-scheme: light) {
+      path { stroke: #000000; }
+      circle { fill: #000000; }
+    }
+  </style>
+  <path
+    d="M32 10
+       C44 9.5, 53.5 18.5, 53 31
+       C52.8 43, 44.2 52.5, 31.5 53
+       C19.5 53.4, 10.5 44.2, 11 32
+       C11.4 22.8, 17.6 15.8, 25.5 15.6"
+    stroke="#ffffff"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M32 19
+       C23.5 18.8, 18.5 24.8, 18.8 32.2
+       C19.2 40, 24.8 45.2, 32.4 45
+       C39.8 44.8, 45.2 39.2, 44.8 31.6
+       C44.5 26.8, 41.8 23.2, 37.8 21.8"
+    stroke="#ffffff"
+    stroke-width="2.3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M30.5 25.8
+       C35 25.2, 38.6 28.4, 38.2 32.6
+       C37.9 36.2, 34.8 38.6, 31.2 38.2
+       C28.1 37.8, 25.8 35.4, 26.2 32.1"
+    stroke="#ffffff"
+    stroke-width="2.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="32" cy="32" r="2.2" fill="#ffffff"/>
+</svg>
