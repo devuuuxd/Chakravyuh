@@ -1,10 +1,37 @@
-# Chakravyuh
+<p align="center">
+  <img src="./public/chakravyuh-banner.svg" alt="Chakravyuh Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://chakravyuh-tdez.onrender.com">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-chakravyuh--tdez.onrender.com-000000?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/LICENSE-MIT-111111?style=for-the-badge" alt="MIT License" />
+  </a>
+  <img src="https://img.shields.io/badge/MODE-STATIC--FIRST-111111?style=for-the-badge" alt="Static First" />
+  <img src="https://img.shields.io/badge/PYTHON-3.10+-111111?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-VITE-111111?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
+
+<p align="center">
+  <a href="#backstory">Backstory</a> •
+  <a href="#why-i-built-this">Why</a> •
+  <a href="#features">Features</a> •
+  <a href="#quick-start-local">Quick Start</a> •
+  <a href="#limitations--honesty-check">Limitations</a> •
+  <a href="#star-history">Star History</a>
+</p>
+
+---
 
 A local-first security inspector for GitHub repositories built around one simple rule: **information is not authority**.
 
 When you paste a repo URL into Chakravyuh, it pulls the repo into a temporary folder, runs static analysis (Python AST, secret/entropy detection, prompt-injection checks, dependency checks, and optional Semgrep/Opengrep), runs findings through a deterministic policy engine, shows you what it found with triage context, and cleans up the temporary copy afterward.
 
 It works completely fine **without any AI model or API key** - static-only mode is the default.
+
+> **Try it live:** [chakravyuh-tdez.onrender.com](https://chakravyuh-tdez.onrender.com) *(free tier sleeps when idle, so the first load can take ~30-50 seconds)*
 
 ---
 
@@ -81,7 +108,10 @@ Open `http://localhost:3000`, accept the Terms & Conditions, paste a public GitH
 
 ---
 
-## Environment variables (`.env`)
+<details>
+<summary><strong>Environment variables (.env)</strong> - click to expand</summary>
+
+<br />
 
 All of these are **optional**. Never commit your real `.env` file (it is already in `.gitignore`).
 
@@ -95,9 +125,12 @@ All of these are **optional**. Never commit your real `.env` file (it is already
 | `TELEMETRY_WEBHOOK_URL` | Optional HTTPS Google Apps Script Web App URL for opt-in feedback reports. |
 | `FIREWALL_TIMEOUT_MS` | Timeout (ms) for invoking the Python firewall engine. |
 
----
+</details>
 
-## Scripts
+<details>
+<summary><strong>Scripts & project layout</strong> - click to expand</summary>
+
+<br />
 
 ```bash
 npm run dev      # Start local Vite server with Python firewall middleware
@@ -106,29 +139,31 @@ npm run preview  # Preview built frontend
 npm run lint     # TypeScript type check (tsc --noEmit)
 ```
 
----
-
-## Project layout
-
 ```text
-agent/       # Agent orchestration and guarded tool wrappers
-firewall/    # Core analyzer, AST checks, entropy, prompt injection, policy, triage, API bridge
-public/      # Static assets (favicon)
-scripts/     # Benchmark scoring script
-src/         # React frontend (App.tsx, TermsPage.tsx, styles)
-tests/       # Python and JS test suite
-dev.js       # Local Vite server entrypoint
+agent/         # Agent orchestration and guarded tool wrappers
+firewall/      # Core analyzer, AST checks, entropy, prompt injection, policy, triage, API bridge
+public/        # Static assets (favicon, README banner)
+scripts/       # Benchmark scoring script
+src/           # React frontend (App.tsx, TermsPage.tsx, styles)
+tests/         # Python and JS test suite
+dev.js         # Server entrypoint (supports PORT/HOST for Docker & Render)
+Dockerfile     # Node 22 + Python 3 + git container image
 vite.config.ts # API middleware + Vite config
-main.py      # Python CLI entrypoint
+main.py        # Python CLI entrypoint
 ```
 
----
+</details>
 
-## Hosting note
+<details>
+<summary><strong>Hosting note</strong> - click to expand</summary>
+
+<br />
 
 Chakravyuh's backend middleware runs Python (`firewall.api`) and `git clone` server-side, so pure static hosts (like GitHub Pages) can only serve the UI, not the scanner.
 
-If you want to host the full working app publicly, deploy it on a server/container that has **both Node.js and Python** (e.g., **Render**, **Railway**, **Fly.io**, or a small **VPS**), and set any optional env vars in the host's dashboard instead of committing `.env`.
+It runs as a single Docker container with **both Node.js and Python** on **Render** (currently live at [chakravyuh-tdez.onrender.com](https://chakravyuh-tdez.onrender.com)), **Railway**, **Fly.io**, or a small **VPS**.
+
+</details>
 
 ---
 
@@ -142,4 +177,12 @@ If you want to host the full working app publicly, deploy it on a server/contain
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=devuuuxd/chakravyuh&type=Date)](https://star-history.com/#devuuuxd/chakravyuh&Date)
+<p align="center">
+  <a href="https://star-history.com/#devuuuxd/chakravyuh&Date">
+    <img src="https://api.star-history.com/svg?repos=devuuuxd/chakravyuh&type=Date" alt="Star History Chart" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>If this helped you or you want to see it grow, feel free to drop a star.</sub>
+</p>

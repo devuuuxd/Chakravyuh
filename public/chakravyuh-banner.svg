@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <rect width="1200" height="320" rx="16" fill="#050505"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <g transform="translate(536, 48) scale(2)">
+    <path
+      d="M32 10 C44 9.5, 53.5 18.5, 53 31 C52.8 43, 44.2 52.5, 31.5 53 C19.5 53.4, 10.5 44.2, 11 32 C11.4 22.8, 17.6 15.8, 25.5 15.6"
+      stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path
+      d="M32 19 C23.5 18.8, 18.5 24.8, 18.8 32.2 C19.2 40, 24.8 45.2, 32.4 45 C39.8 44.8, 45.2 39.2, 44.8 31.6 C44.5 26.8, 41.8 23.2, 37.8 21.8"
+      stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path
+      d="M30.5 25.8 C35 25.2, 38.6 28.4, 38.2 32.6 C37.9 36.2, 34.8 38.6, 31.2 38.2 C28.1 37.8, 25.8 35.4, 26.2 32.1"
+      stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="32" r="2.2" fill="#ffffff"/>
+  </g>
+  <text x="600" y="218" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="38" font-weight="500" letter-spacing="18">CHAKRAVYUH</text>
+  <text x="600" y="256" text-anchor="middle" fill="#ffffff" fill-opacity="0.52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="6">LOCAL-FIRST REPOSITORY SECURITY INSPECTOR</text>
+  <line x1="560" y1="276" x2="640" y2="276" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="600" y="298" text-anchor="middle" fill="#ffffff" fill-opacity="0.38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="5">INFORMATION ≠ AUTHORITY</text>
+</svg>
