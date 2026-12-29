@@ -1,16 +1,20 @@
 import { createServer } from 'vite';
 import configFn from './vite.config.ts';
 
+const port = Number.parseInt(process.env.PORT || '3000', 10) || 3000;
+const host = process.env.HOST || '0.0.0.0';
+
 const config = typeof configFn === 'function' ? await configFn({}) : configFn;
 const server = await createServer({
   ...config,
   configFile: false,
   server: {
     ...config.server,
-    port: 3000,
-    host: '0.0.0.0',
+    port,
+    host,
+    allowedHosts: true,
   },
 });
 
 await server.listen();
-console.log(`Server ready at http://localhost:${server.config.server.port}`);
+console.log(`Server ready at http://${host}:${server.config.server.port}`);
