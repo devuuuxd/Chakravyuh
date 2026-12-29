@@ -178,8 +178,8 @@ It runs as a single Docker container with **both Node.js and Python** on **Rende
 ## Star History
 
 <p align="center">
-  <a href="https://star-history.com/#devuuuxd/chakravyuh&Date">
-    <img src="https://api.star-history.com/svg?repos=devuuuxd/chakravyuh&type=Date" alt="Star History Chart" />
+  <a href="https://www.star-history.com/?repos=devuuuxd%2Fchakravyuh&type=date&logscale=&legend=bottom-right">
+    <img src="https://api.star-history.com/chart?repos=devuuuxd/chakravyuh&type=date&logscale=&legend=bottom-right" alt="Star History Chart" />
   </a>
 </p>
 
